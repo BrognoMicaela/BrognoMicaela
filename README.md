@@ -1,5 +1,6 @@
-## Hi there 👋
+## Hola, soy Micaela 👋
 
+Soy estudiante de ingeniería electrónica en la UTN FRH
 <!--
 **BrognoMicaela/BrognoMicaela** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
